@@ -24,6 +24,8 @@ npm run build
 npm run lint
 ```
 
-Las pruebas usan Jasmine, Karma y jsdom. Para probar autenticación entre orígenes, el backend debe permitir el origen del frontend en `CORS_ALLOWED_ORIGINS` y aceptar credenciales.
+Las pruebas usan Jasmine, Karma y jsdom. `npm test` genera el reporte de cobertura en `coverage/frontend` (HTML y LCOV) para `ProductCard` y el cliente HTTP autenticado. Para probar autenticación entre orígenes, el backend debe permitir el origen del frontend en `CORS_ALLOWED_ORIGINS` y aceptar credenciales.
 
 El frontend envía el JWT de acceso como Bearer y recibe la cookie HttpOnly de renovación del backend. No guardes tokens, claves ni archivos `.env.local` en el repositorio.
+
+El manual de usuario, la documentación de la API y las evidencias están en el [repositorio del backend](https://github.com/cegardini-hue/tienda-bakend/tree/main/docs).
